@@ -116,3 +116,8 @@ Pro vzdělávací obsah navíc: `md-skills/vzdelavaci-metodiky.md` (RVP/ŠVP, CZ
 - sw.js cachuje pevný seznam souborů; při změně obsahu zvýšit verzi. Autoritativní manifest je pouze kořenový manifest.json.
 - Písma jsou vložená pro offline běh; licence v licenses/. SVG export nepoužívá vzdálené fonty.
 - Veřejné README.md/README.cs.md a docs/VERIFICATION.md jsou dokumentace GitHubu.
+
+## TODO / otevřené kroky
+
+- **Před balíčkem pro Google Play:** vytvořit webovou stránku z PDF, kde bude i metodika (kanonické pravidlo zadání 2026-12-13).
+- **Repo/deploy hygiena:** `*.docx` a `*.pdf` zůstávají jen lokálně (nesmí být součástí repa ani deploye). Před commitem/deployem kontrolovat, že nejsou trackované.

@@ -20,3 +20,7 @@ hefaistos-*.json
 
 # Lokální testy a dokumentace (neuploaduje se na GitHub)
 testing/
+
+# Lokální PDF/DOCX (metodika/podklady) - nejsou součástí repa ani deploye
+*.pdf
+*.docx
